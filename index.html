@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Smart Study Assistant</title>
+    <style>
+        /* Body style */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* Container Card */
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            width: 650px;
+            max-width: 90%;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        /* Heading */
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        /* Textarea */
+        textarea {
+            width: 100%;
+            padding: 15px;
+            border-radius: 12px;
+            border: 1px solid #ccc;
+            resize: none;
+            font-size: 16px;
+        }
+
+        /* Button */
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #764ba2, #667eea);
+        }
+
+        /* Result Card */
+        .result {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f0f4ff;
+            border-left: 6px solid #667eea;
+            border-radius: 12px;
+            text-align: left;
+            font-size: 16px;
+            white-space: pre-line; /* preserves line breaks for questions */
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>AI Smart Study Assistant 🎓</h1>
+    <p>Final Year B.Sc Project</p>
+
+    <form method="POST">
+        <textarea name="text" placeholder="Ask your academic question..." rows="5"></textarea>
+        <br>
+        <button type="submit">Generate Answer</button>
+    </form>
+
+    {% if result %}
+    <div class="result">
+        <h3>Result:</h3>
+        <p>{{ result }}</p>
+    </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
